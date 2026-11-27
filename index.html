@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="notes-container">
+
+        <header class="header">
+            <div>
+                <h1>My Notes</h1>
+                <p>Capture your thoughts and ideas</p>
+            </div>
+            <span class="notes-count" id="notesCount">0 Notes</span>
+        </header>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your notes..."
+                autocomplete="off"
+            >
+        </section>
+
+        <section class="note-form">
+            <h2 id="formTitle">Create a New Note</h2>
+
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Enter note title..."
+                maxlength="60"
+            >
+
+            <textarea
+                id="noteContent"
+                placeholder="Write your thoughts here..."
+                rows="5"
+                maxlength="1000"
+            ></textarea>
+
+            <p id="message" class="message"></p>
+
+            <div class="form-actions">
+                <button id="saveBtn">Add Note</button>
+                <button id="cancelBtn" class="cancel-btn">Cancel</button>
+            </div>
+        </section>
+
+        <section class="notes-section">
+            <div class="section-heading">
+                <h2>Your Notes</h2>
+            </div>
+
+            <div class="notes-grid" id="notesGrid">
+                <!-- Notes will appear here -->
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <h3>No notes yet!</h3>
+                <p>Create your first note to get started.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Notes App | Your thoughts, organized.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
